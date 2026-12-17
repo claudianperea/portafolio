@@ -224,4 +224,4 @@ El portafolio también representa un proyecto en constante evolución, al que se
 - Perfil: Desarrolladora de software en formación.
 
 **Correo:** andrea07082006@gmail.com
-**GitHub:** [@claudianperea](https://github.com/claudianperea)
+**GitHub:** [@claudianperea](https://github.com/claudianperea).
